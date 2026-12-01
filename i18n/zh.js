@@ -6,7 +6,7 @@ window.MODEANI_I18N["zh"] = {
   "campaignName": "莫德·阿尼",
   "meta": {
     "title": "莫德·阿尼 · 感谢又一天",
-    "description": "一天中的第一句话：感谢你把我的灵魂归还给我。一项全球非营利运动，让世界各地的每一个人都以感恩开始新的一天。"
+    "description": "一天中的第一句话：感谢你把我的灵魂归还给我。一项全球感恩运动，让世界各地的每一个人都以感恩开始新的一天。"
   },
   "prayer": {
     "translit": {
@@ -22,9 +22,11 @@ window.MODEANI_I18N["zh"] = {
     }
   },
   "ui": {
+    "dlGateHint": "留下邮箱即可下载。",
+    "dlGateBtn": "下载",
     "skip": "跳到正文",
     "langLabel": "语言",
-    "heroEyebrow": "一项全球非营利运动",
+    "heroEyebrow": "一项全球感恩运动",
     "tagline": "感谢又一天",
     "heroLead": "清晨的第一句话。献给每一个人。",
     "heroCta": "了解这段祷文",
@@ -85,7 +87,7 @@ window.MODEANI_I18N["zh"] = {
     "copy": "复制链接",
     "copied": "链接已复制！",
     "shareText": "明天睁开眼睛时，说一句“莫德·阿尼”（莫德·阿尼）：“感谢你把我的灵魂归还给我。”用12秒钟以感恩开始新的一天 🌅",
-    "footerNonprofit": "非营利运动。免费，面向全世界。",
+    "footerNonprofit": "全球感恩运动。免费，面向全世界。",
     "sponsorLabel": "特别支持",
     "demoBadge": "演示 · 提案",
     "printEyebrow": "放在床头",

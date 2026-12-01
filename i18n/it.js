@@ -6,7 +6,7 @@ window.MODEANI_I18N["it"] = {
   "campaignName": "Modè Ani",
   "meta": {
     "title": "Modè Ani · Grazie per un giorno in più",
-    "description": "Le prime parole del giorno: grazie per avermi restituito l’anima. Una campagna mondiale senza scopo di lucro perché tutti, in ogni parte del mondo, inizino la giornata ringraziando."
+    "description": "Le prime parole del giorno: grazie per avermi restituito l’anima. Un movimento mondiale di gratitudine perché tutti, in ogni parte del mondo, inizino la giornata ringraziando."
   },
   "prayer": {
     "translit": {
@@ -18,9 +18,11 @@ window.MODEANI_I18N["it"] = {
     }
   },
   "ui": {
+    "dlGateHint": "Lascia la tua email per scaricare.",
+    "dlGateBtn": "Scarica",
     "skip": "Vai al contenuto",
     "langLabel": "Lingua",
-    "heroEyebrow": "Una campagna mondiale senza scopo di lucro",
+    "heroEyebrow": "Un movimento mondiale di gratitudine",
     "tagline": "Grazie per un giorno in più",
     "heroLead": "Le prime parole del mattino. Per tutti.",
     "heroCta": "Scopri la preghiera",
@@ -81,7 +83,7 @@ window.MODEANI_I18N["it"] = {
     "copy": "Copia link",
     "copied": "Link copiato!",
     "shareText": "Domani, appena apri gli occhi, di’ Modè Ani: “Grazie per avermi restituito l’anima.” 12 secondi per iniziare la giornata con gratitudine 🌅",
-    "footerNonprofit": "Una campagna senza scopo di lucro. Gratuita, per tutto il mondo.",
+    "footerNonprofit": "Un movimento mondiale di gratitudine. Gratuito, per tutto il mondo.",
     "sponsorLabel": "Con il sostegno di",
     "demoBadge": "DEMO · Proposta",
     "printEyebrow": "Per il tuo comodino",

@@ -32,17 +32,14 @@
       title.innerHTML = '<span aria-hidden="true">🌐</span> ' + a + (c === "en" ? "" : ' <span class="langbar-en">' + T.en + '</span>');
       Array.prototype.forEach.call(row.children, function (ch) { ch.classList.toggle("on", ch.getAttribute("data-code") === c); });
     }
-    function close() { root.classList.remove("lang-unpicked"); root.style.removeProperty("--langbar-h"); bar.classList.remove("in"); setTimeout(function () { if (bar.parentNode) bar.parentNode.removeChild(bar); }, 350); }
+    function close() { root.classList.remove("lang-unpicked"); bar.classList.remove("in"); setTimeout(function () { if (bar.parentNode) bar.parentNode.removeChild(bar); }, 350); }
     x.addEventListener("click", function () { mark("closed"); close(); });
     var sel = document.getElementById("lang-select");
     if (sel) sel.addEventListener("change", function () { mark(sel.value); close(); });
     document.addEventListener("modeani:lang", label);
     label();
-    function sync() { if (bar.parentNode) root.style.setProperty("--langbar-h", bar.offsetHeight + "px"); }
-    document.addEventListener("modeani:lang", function () { setTimeout(sync, 0); });
-    window.addEventListener("resize", sync);
-    document.body.appendChild(bar); sync(); root.classList.add("lang-unpicked");
-    setTimeout(function () { sync(); bar.classList.add("in"); }, 700);
+    document.body.appendChild(bar); root.classList.add("lang-unpicked");
+    setTimeout(function () { bar.classList.add("in"); }, 700);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(init, 0); }); else setTimeout(init, 0);
 })();

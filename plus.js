@@ -87,7 +87,7 @@
     setTimeout(function () { finish("thanksText"); }, 8000);
     fetch(CFG.plusEndpoint, { method: "POST", body: body })
       .then(function (r) { return r.json(); })
-      .then(function (j) { finish(j && j.ok ? "thanksText" : "errNet"); })
+      .then(function (j) { if (j && j.ok && window.ModeAniTrack) window.ModeAniTrack("Lead", { content_name: "Tarjeta Plus", content_category: "email_signup", optin: f.optin.checked ? "1" : "0" }); finish(j && j.ok ? "thanksText" : "errNet"); })
       .catch(function () { finish("errNet"); });
   }
 

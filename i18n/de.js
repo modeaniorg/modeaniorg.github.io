@@ -6,7 +6,7 @@ window.MODEANI_I18N["de"] = {
   "campaignName": "Mode Ani",
   "meta": {
     "title": "Mode Ani · Danke für einen weiteren Tag",
-    "description": "Die ersten Worte des Tages: Danke, dass Du mir meine Seele zurückgegeben hast. Eine weltweite gemeinnützige Kampagne, damit alle, überall auf der Welt, den Tag mit Dankbarkeit beginnen."
+    "description": "Die ersten Worte des Tages: Danke, dass Du mir meine Seele zurückgegeben hast. Eine weltweite Bewegung der Dankbarkeit, damit alle, überall auf der Welt, den Tag mit Dankbarkeit beginnen."
   },
   "prayer": {
     "translit": {
@@ -18,9 +18,11 @@ window.MODEANI_I18N["de"] = {
     }
   },
   "ui": {
+    "dlGateHint": "Hinterlasse deine E-Mail, um herunterzuladen.",
+    "dlGateBtn": "Herunterladen",
     "skip": "Zum Inhalt springen",
     "langLabel": "Sprache",
-    "heroEyebrow": "Eine weltweite gemeinnützige Kampagne",
+    "heroEyebrow": "Eine weltweite Bewegung der Dankbarkeit",
     "tagline": "Danke für einen weiteren Tag",
     "heroLead": "Die ersten Worte am Morgen. Für alle.",
     "heroCta": "Das Gebet entdecken",
@@ -81,7 +83,7 @@ window.MODEANI_I18N["de"] = {
     "copy": "Link kopieren",
     "copied": "Link kopiert!",
     "shareText": "Morgen, wenn du die Augen öffnest, sag Mode Ani: „Danke, dass Du mir meine Seele zurückgegeben hast.“ 12 Sekunden, um den Tag dankbar zu beginnen 🌅",
-    "footerNonprofit": "Eine gemeinnützige Kampagne. Kostenlos, für die ganze Welt.",
+    "footerNonprofit": "Eine weltweite Bewegung der Dankbarkeit. Kostenlos, für die ganze Welt.",
     "sponsorLabel": "Mit Unterstützung von",
     "demoBadge": "DEMO · Entwurf",
     "printEyebrow": "Für deinen Nachttisch",

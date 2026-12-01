@@ -1,10 +1,22 @@
 <!doctype html>
 <html lang="es" dir="ltr">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X4LJ0YL733"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X4LJ0YL733');
+</script>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="facebook-domain-verification" content="pphcedvj7zxnep6guaf54u1dxtjott" />
+  <!-- Meta Pixel 1546042517331811 + events: loaded by /tracking.js after consent -->
+  <script src="/tracking.js" defer></script>
   <title>Modé Ani · Gracias por un día más</title>
-  <meta name="description" content="Las primeras palabras del día: gracias por devolverme el alma. Una campaña mundial sin fines de lucro para que todos, en cualquier lugar del mundo, empiecen el día agradeciendo.">
+  <meta name="description" content="Las primeras palabras del día: gracias por devolverme el alma. Un movimiento mundial de gratitud para que todos, en cualquier lugar del mundo, empiecen el día agradeciendo.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#1b1440">
   <meta property="og:type" content="website">
@@ -43,6 +55,7 @@
   <script src="assets/video/parts.js"></script>
   <script src="script.js" defer></script>
   <script src="plus.js" defer></script>
+  <script src="dl-gate.js" defer></script>
   <script src="langprompt.js" defer></script>
 </head>
 <body>
@@ -87,7 +100,7 @@
         <svg class="earth" viewBox="0 0 1440 320" preserveAspectRatio="none"><defs><linearGradient id="eg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1b3d"/><stop offset="1" stop-color="#120c22"/></linearGradient></defs><path d="M0 170 C 240 120 420 150 620 132 S 1040 96 1220 128 S 1440 120 1440 120 V320 H0Z" fill="#3a2350" opacity=".55"/><path d="M0 220 C 300 168 520 210 760 190 S 1180 160 1440 196 V320 H0Z" fill="url(#eg)"/></svg>
       </div>
       <div class="hero-inner">
-        <p class="eyebrow" data-i18n="ui.heroEyebrow">Una campaña mundial sin fines de lucro</p>
+        <p class="eyebrow" data-i18n="ui.heroEyebrow">Un movimiento mundial de gratitud</p>
         <p class="hero-hebrew" lang="he" dir="rtl">מוֹדֶה אֲנִי</p>
         <h1 id="hero-title" class="hero-title"><span data-campaign-name>Modé Ani</span></h1>
         <p class="slogan" data-i18n="ui.slogan">RECONOCÉ. AGRADECÉ. DESPERTÁ.</p>
@@ -154,6 +167,12 @@
             <p class="gender-note" data-i18n="ui.genderNote">Los hombres dicen «Modé», las mujeres «Modá».</p>
           </figcaption>
         </figure>
+        <form class="dl-gate" data-for="card-dl" novalidate>
+          <label class="dl-gate-field"><span class="dl-gate-hint" data-i18n="ui.dlGateHint">Dejá tu email para descargar.</span>
+            <input name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="tu@email.com" dir="ltr"></label>
+          <button type="submit" class="btn btn-gold" data-i18n="ui.dlGateBtn">Descargar</button>
+          <p class="dl-gate-err" role="alert" data-i18n="plus.errEmail" hidden>Revisá el email.</p>
+        </form>
         <div class="dl-cta">
           <a class="btn btn-gold btn-dl" id="card-dl" href="assets/cards/modeani-es.pdf" download="modeani-es.pdf"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="ui.downloadBtn">Descargá tu Modé Ani para imprimir</span></a>
         </div>
@@ -204,6 +223,12 @@
           <p class="eyebrow gold" data-i18n="ui.printEyebrow">Para tu mesa de luz</p>
           <h2 id="print-title" data-i18n="ui.printTitle">Descargá e imprimí tu Modé Ani</h2>
           <p class="lead" data-i18n="ui.printText">Una tarjeta para tener junto a la cama: en hebreo con nikud, con la fonética y la traducción en tu idioma.</p>
+        <form class="dl-gate" data-for="card-png card-pdf" novalidate>
+          <label class="dl-gate-field"><span class="dl-gate-hint" data-i18n="ui.dlGateHint">Dejá tu email para descargar.</span>
+            <input name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="tu@email.com" dir="ltr"></label>
+          <button type="submit" class="btn btn-night" data-i18n="ui.dlGateBtn">Descargar</button>
+          <p class="dl-gate-err" role="alert" data-i18n="plus.errEmail" hidden>Revisá el email.</p>
+        </form>
           <div class="print-actions">
             <a class="btn btn-night" id="card-png" href="assets/cards/modeani-es.jpg" download="modeani-es.jpg"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="ui.printPng">Descargar tarjeta</span></a>
             <a class="print-pdf" id="card-pdf" href="assets/cards/modeani-es.pdf" download="modeani-es.pdf" data-i18n="ui.printPdf">PDF para imprimir (A5)</a>
@@ -325,7 +350,12 @@
     <div class="wrap narrow">
       <p class="footer-hebrew" lang="he" dir="rtl">רַבָּה אֱמוּנָתֶךָ</p>
       <p class="footer-soul"><span class="soul-en" lang="en" dir="ltr">Wake up your soul</span><span class="soul-local" data-i18n="ui.soulLocal">Despertá tu alma</span><span class="footer-hash" lang="en" dir="ltr">#WakeUpYourSoul</span></p>
-      <p data-i18n="ui.footerNonprofit">Campaña sin fines de lucro. Gratis, para todo el mundo.</p>
+      <nav class="footer-social" aria-label="Redes / Social" style="display:flex;justify-content:center;gap:22px;margin:18px 0 6px">
+        <a href="https://www.instagram.com/modehaniorg/" target="_blank" rel="noopener" aria-label="Instagram @modehaniorg" style="color:inherit;display:inline-flex;opacity:.9"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.facebook.com/1433899929803219" target="_blank" rel="noopener" aria-label="Facebook Modé Ani" style="color:inherit;display:inline-flex;opacity:.9"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a>
+        <a href="https://www.tiktok.com/@modeaniorg" target="_blank" rel="noopener" aria-label="TikTok @modeaniorg" style="color:inherit;display:inline-flex;opacity:.9"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor"><path d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.6-2.6 6.3-6.1 6.3S4.4 18.3 4.4 15c0-3.5 3-6.1 6.6-5.7v3.1c-1.6-.4-3.3.7-3.3 2.6 0 1.5 1.2 2.7 2.8 2.7 1.7 0 2.9-1.2 2.9-3.2V3h3.2z"/></svg></a>
+      </nav>
+      <p data-i18n="ui.footerNonprofit">Un movimiento mundial de gratitud. Gratis, para todo el mundo.</p>
     </div>
   </footer>
 

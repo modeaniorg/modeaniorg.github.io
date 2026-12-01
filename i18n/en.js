@@ -6,7 +6,7 @@ window.MODEANI_I18N["en"] = {
   "campaignName": "Modeh Ani",
   "meta": {
     "title": "Modeh Ani · Thank You for One More Day",
-    "description": "The first words of the day: thank you for giving my soul back. A worldwide non-profit campaign so that everyone, everywhere, can start the day with gratitude."
+    "description": "The first words of the day: thank you for giving my soul back. A global movement of gratitude so that everyone, everywhere, can start the day with gratitude."
   },
   "prayer": {
     "translit": {
@@ -18,9 +18,11 @@ window.MODEANI_I18N["en"] = {
     }
   },
   "ui": {
+    "dlGateHint": "Leave your email to download.",
+    "dlGateBtn": "Download",
     "skip": "Skip to content",
     "langLabel": "Language",
-    "heroEyebrow": "A worldwide non-profit campaign",
+    "heroEyebrow": "A global movement of gratitude",
     "tagline": "Thank you for one more day",
     "heroLead": "The first words of the morning. For everyone.",
     "heroCta": "Discover the prayer",
@@ -81,7 +83,7 @@ window.MODEANI_I18N["en"] = {
     "copy": "Copy link",
     "copied": "Link copied!",
     "shareText": "Tomorrow, when you open your eyes, say Modeh Ani: “Thank you for giving my soul back.” 12 seconds to start the day grateful 🌅",
-    "footerNonprofit": "A non-profit campaign. Free, for the whole world.",
+    "footerNonprofit": "A global movement of gratitude. Free, for the whole world.",
     "sponsorLabel": "Supported by",
     "demoBadge": "DEMO · Proposal",
     "printEyebrow": "For your bedside",

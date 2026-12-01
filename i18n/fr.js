@@ -6,7 +6,7 @@ window.MODEANI_I18N["fr"] = {
   "campaignName": "Modé Ani",
   "meta": {
     "title": "Modé Ani · Merci pour un jour de plus",
-    "description": "Les premiers mots de la journée : merci de m’avoir rendu mon âme. Une campagne mondiale à but non lucratif pour que chacun, partout dans le monde, commence la journée en disant merci."
+    "description": "Les premiers mots de la journée : merci de m’avoir rendu mon âme. Un mouvement mondial de gratitude pour que chacun, partout dans le monde, commence la journée en disant merci."
   },
   "prayer": {
     "translit": {
@@ -18,9 +18,11 @@ window.MODEANI_I18N["fr"] = {
     }
   },
   "ui": {
+    "dlGateHint": "Laissez votre email pour télécharger.",
+    "dlGateBtn": "Télécharger",
     "skip": "Aller au contenu",
     "langLabel": "Langue",
-    "heroEyebrow": "Une campagne mondiale à but non lucratif",
+    "heroEyebrow": "Un mouvement mondial de gratitude",
     "tagline": "Merci pour un jour de plus",
     "heroLead": "Les premiers mots du matin. Pour tous.",
     "heroCta": "Découvrir la prière",
@@ -81,7 +83,7 @@ window.MODEANI_I18N["fr"] = {
     "copy": "Copier le lien",
     "copied": "Lien copié !",
     "shareText": "Demain, en ouvrant les yeux, dites Modé Ani : « Merci de m’avoir rendu mon âme. » 12 secondes pour commencer la journée avec gratitude 🌅",
-    "footerNonprofit": "Une campagne à but non lucratif. Gratuite, pour le monde entier.",
+    "footerNonprofit": "Un mouvement mondial de gratitude. Gratuit, pour le monde entier.",
     "sponsorLabel": "Avec le soutien de",
     "demoBadge": "DÉMO · Proposition",
     "printEyebrow": "Pour votre table de chevet",

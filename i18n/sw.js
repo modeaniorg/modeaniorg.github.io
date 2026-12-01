@@ -6,7 +6,7 @@ window.MODEANI_I18N["sw"] = {
   "campaignName": "Mode Ani",
   "meta": {
     "title": "Mode Ani · Asante kwa siku nyingine",
-    "description": "Maneno ya kwanza ya siku: asante kwa kunirudishia roho yangu. Kampeni ya kimataifa isiyo ya faida, ili kila mtu, popote duniani, aanze siku kwa shukrani."
+    "description": "Maneno ya kwanza ya siku: asante kwa kunirudishia roho yangu. Harakati ya shukrani duniani kote, ili kila mtu, popote duniani, aanze siku kwa shukrani."
   },
   "prayer": {
     "translit": {
@@ -18,9 +18,11 @@ window.MODEANI_I18N["sw"] = {
     }
   },
   "ui": {
+    "dlGateHint": "Weka barua pepe yako ili kupakua.",
+    "dlGateBtn": "Pakua",
     "skip": "Ruka hadi maudhui",
     "langLabel": "Lugha",
-    "heroEyebrow": "Kampeni ya kimataifa isiyo ya faida",
+    "heroEyebrow": "Harakati ya shukrani duniani kote",
     "tagline": "Asante kwa siku nyingine",
     "heroLead": "Maneno ya kwanza ya asubuhi. Kwa kila mtu.",
     "heroCta": "Gundua sala",
@@ -81,7 +83,7 @@ window.MODEANI_I18N["sw"] = {
     "copy": "Nakili kiungo",
     "copied": "Kiungo kimenakiliwa!",
     "shareText": "Kesho, unapofungua macho, sema Mode Ani: “Asante kwa kunirudishia roho yangu.” Sekunde 12 za kuanza siku kwa shukrani 🌅",
-    "footerNonprofit": "Kampeni isiyo ya faida. Bure, kwa dunia nzima.",
+    "footerNonprofit": "Harakati ya shukrani duniani kote. Bure, kwa dunia nzima.",
     "sponsorLabel": "Kwa ushirikiano wa",
     "demoBadge": "DEMO · Pendekezo",
     "printEyebrow": "Kwa meza ya kando ya kitanda",
